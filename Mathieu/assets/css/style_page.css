@@ -1,0 +1,859 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+
+
+
+body{
+    overflow-x: hidden;
+    
+}
+
+
+
+#en-tete{
+    width: 100%;
+    height: 300px;
+    position: relative;
+    
+}
+
+#titre_page{
+    background-color: white;
+    width: 100%;
+    height: 150px;
+}
+
+div .header{
+    display: inline-block;
+}
+
+#info_table{
+    top: 0px;
+    position: absolute;
+    width: 250px;
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+}
+#header1{
+    height: 150px;
+    width: 400px;
+    position: relative;
+    top: 0px;
+    background-color: white;
+    border-top-right-radius: 0px;
+    
+}
+
+
+#header2{
+    height: 150px;
+    width: 40%;
+    position: relative;
+    left: 0px;
+    color: white;
+}
+
+#text-header{
+    position: absolute;
+    background-color: transparent;
+    font-size: 25px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: #222327;
+    top: 25px;
+    left: 50px;
+}
+
+#header3{
+    height: 100px;
+    width: 20%;
+    position: relative;
+    top: -70px;
+    left: 120px;
+    z-index: 1;
+    
+}
+
+.header a{
+    text-decoration: none;
+    font-size: 40px;
+    margin-top: 5px;
+    position: relative;
+    top: 7px;
+    left: 30px;
+    color: black;
+}
+
+.header a:hover{
+    font-size: 50px;
+    transition-duration: 0.3s;
+    
+}
+
+/* barre de menu */
+#barre_menu{
+    width: 100%;
+    height: 150px;
+    background-color: white;    
+    font-family: 'Playfair Display', serif;
+    border-top: 2px solid black;
+}
+
+#logo-page{
+    position: relative;
+    display: flex;
+    width: 400px;
+    height: 150px;
+    top: 0px;
+    left: 0px;
+    border-bottom-right-radius: 0px;
+    background-color: white;
+}
+
+div#logo-page img{
+    width: 300px;
+    height: 300px;
+    position: relative;
+    top: -150px;
+}
+
+
+
+#search{
+
+        position: relative;
+        display: flex;
+        width: 350px;
+        height: 100px;
+        top: -170px;
+        left: 1000px;
+
+        
+    }
+
+    .search-box:hover > .search-text{
+        width: 240px;
+        padding: 0 6px;
+        position: relative;
+    }
+    .search-box:hover > .search-btn{
+        background: transparent;
+        position: relative;
+        top: -30px;
+    }
+    
+    .search-box{
+        position: absolute;
+        transform: translate(-50%,-50%);
+        background: #3ba7bb;
+        height: 100px;
+        border-radius: 100px;
+        padding: 10px;
+        top: 35px;
+        left: 70px;
+        z-index: 1;
+    }
+    .search-btn{
+        position: relative;
+        top: 0px;
+        color: white;
+        float:right;
+        font-size: 30px;
+        border-radius: 50px;
+        background: transparent;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        transition: 0.4s;
+    }
+    .search-text{
+        position: relative;
+        left: -10px;
+        top: 0px;
+        border: none;
+        background: none;
+        outline: none;
+        float: left;
+        padding: 0;
+        color: white;
+        font-size: 16px;
+        transition: 0.4s;
+        line-height: 40px;
+        width: 0px;
+    }
+        
+
+/* style menu */
+
+#navigation{
+    position: relative;
+    width: 800px;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    padding-left: 0px;
+    left: 200px;
+    top: -100px;
+    background-color: transparent;
+    
+}
+
+#navigation ul{
+    display: flex;
+    width: 350px;
+       
+}
+
+#navigation ul li{
+    position:  relative;
+    list-style-type: none;
+    width: 70px;
+    height: 70px;
+    z-index: 1;
+}
+
+#navigation ul li a{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+    text-align: center;
+    font-weight: 500;
+}
+
+#navigation ul li a .icon{
+    position: relative;
+    display: block;
+    line-height: 75px;
+    font-size: 40px;
+    text-align: center;
+    transition: 0.5s;
+    color: #222327;
+}
+
+#navigation ul li:hover a .icon{
+    transform: translateY(-27px);
+    color: #ffc045;
+}
+
+#navigation ul li a .text{
+    position: absolute;
+    color: #222327;
+    font-weight: 700;
+    font-size: 18px;
+    letter-spacing: 1px;
+    transition: 0.5s;
+    opacity: 0;
+    transform: translateY(20px);
+}
+
+#navigation ul li:hover a .text{
+    opacity: 2;
+    transform: translateY(10px);
+}
+
+/* ACCUEIL ET A PROPOS */
+#ACCUEIL{
+    width: 100%;
+    height: 200vh;
+    background-color: transparent;
+    position: relative;
+    top: 0px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: white;
+    border-top: 2px solid;
+    left: 1%;
+    
+}
+#ACCUEIL h1{
+    color: #0a91ab;
+    font-size: 60px;
+}
+#ACCUEIL #tit{
+    color:black ;
+    font-size: 15px;
+    
+    font-family: 'koulen', cursive;
+    text-align: center;
+}
+#text1 h2{
+    font-family: 'koulen';
+    font-size: 40px;
+}
+#text2 h2{
+    font-family: 'koulen';
+    font-size: 40px;
+    color: black;
+    
+}
+.accueil_fixe{
+    position: absolute;
+    top: 20%;
+    left: 5%;
+    width: 1200px;
+    height: 80vh;
+    border-radius: 0px;
+    box-shadow: #000;
+    
+    overflow: hidden;    
+}
+
+.accueil_mobile{
+    width: 2400px;
+    height: 80vh;
+    animation-name: slider1;
+    animation-duration: 10s;
+    position: relative;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+        
+}
+@keyframes slider1{
+    0%{
+        left: 0px;
+    }
+    50%{
+        left: 0px;
+    }
+    55%{
+        left: -1200px;
+    }
+    100%{
+        left: -1200px;
+    }
+
+}
+
+.accueil_text{
+    float: left;
+    width: 1200px;
+    height: 80vh;
+    padding-top: 100px;
+    padding-left: 50px;
+    padding-right: 10%;
+    text-align: justify;
+    color:black;
+            
+}
+
+div.accueil_text#text1{
+    background-image: url(../imgs/etudiant2.webp);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+div.accueil_text#text2{
+    background-image: url(../imgs/etudiant4.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+h2#Accueil{
+    position: relative;
+    left: 500px;
+    top: 25px ;
+}
+
+
+
+div.info-accueil{
+    display: inline-block;
+    width: 500px;
+    height: 60vh;
+    position: relative;
+    top: 100vh;
+    left: 5%;
+    margin-left: 50px;
+    z-index: 1;
+    margin-top: 5%;
+}
+
+div.info-accueil#info-accueil1{
+    color: black;
+    border: 2px solid black;    
+    border-radius: 5px;
+    top: 700px;
+}
+
+div.info-accueil#info-accueil2{
+    position: relative;
+    left: 50px;
+    top: 700px;
+    border: 2px solid black;
+    border-radius: 5px;
+    
+}
+
+.info-accueil-image{
+    
+    width: 350px;
+    height: 50vh;
+    background: wheat;
+    margin-left: 0%;
+    margin-top: 0%;
+    
+}
+.info-accueil-image img{
+    width: 270px;
+    height: 270px;
+    position: absolute;
+    left: 40px;
+    top: 7px;
+}
+.info-accueil-image img:hover{
+    
+    transform: rotate(2deg) scale(0.9,0.9);
+    transition: all 0.3s ease-in-out;
+}
+
+.info-accueil-text{
+    width: 150px;
+    height: 50vh;
+    float: right;
+    position: absolute;
+    top: 0px;
+    left: 345px;
+    text-align: justify;
+    overflow-y: scroll;
+    background: wheat;
+}
+.info-accueil-lien{
+    width: 496px;
+    height: 9vh;
+    border-top: 2px solid black;
+    background: #3ba7bb;
+}
+.info-accueil-lien a{
+    text-decoration: none;
+    color: #222327;
+    border: 2px solid transparent;
+    border-radius: 10px;
+    position: relative;
+    left: 35%;
+    top: 15px;
+    padding: 10px 10px 10px 10px;
+    background: white;
+}
+.info-accueil-lien a:hover{
+  text-transform: uppercase;
+  color:#000;
+  font-weight: 700;
+  box-shadow: #3ba7bb;
+  background: white;
+}
+
+/* a propos */
+#APROPOS{
+    width: 100%;
+    height: 185vh;
+    background-color: white;
+    position: relative;
+    font-family: 'Playfair Display', serif;
+
+
+}
+.apropos_fixe{
+    position: absolute;
+    top: 20%;
+    left: 5%;
+    width: 1200px;
+    height: 80vh;
+    border-radius: 50px;
+    
+    overflow: hidden;    
+}
+
+.apropos_mobile{
+    width: 2400px;
+    height: 80vh;
+    animation-name: slider2;
+    animation-duration: 10s;
+    position: relative;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+        
+}
+@keyframes slider2{
+    0%{
+        left: 0px;
+    }
+    65%{
+        left: 0px;
+    }
+    70%{
+        left: -1200px;
+    }
+    100%{
+        left: -1200px;
+    }
+
+}
+
+.apropos_text{
+    float: left;
+    width: 1200px;
+    height: 80vh;
+    padding-left: 50px;
+    padding-top: 100px;
+    padding-right: 10%;
+    text-align: justify;
+    color: black;
+            
+}
+
+div.apropos_text#text1{
+    background-image: url(../imgs/etudiant5.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+div.apropos_text#text2{
+    background-image: url(../imgs/etudiant5.webp);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+ 
+#Apropos {
+    position: relative;
+    top: 25px;
+}
+
+#info-apropos{
+    position: relative;
+    width: 1200px;
+    height: 60vh;
+    top: 600px;
+    left: 70px;
+    display: flex;
+    margin-top: 5%;
+}
+#info-apropos div{
+    display: inline-block;
+    width: 500px;
+    margin-left: 65px;
+    margin-top: 30px;
+    height: 50vh;
+    border: 3px solid black;
+    border-radius: 40px;
+    animation-name: movement;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+@keyframes movement{
+    0%{
+        transform: scale(0.9,0.9);
+    }
+    25%{
+        transform: scale(1,1);
+    }
+    50%{
+        transform: scale(1.1,1.1);
+    }
+    75%{
+        transform: scale(1.1,1.1);
+    }
+    100%{
+        transform: scale(1,1);
+    }
+    
+}
+
+
+
+
+/* menu fixe */
+#menu-fixe{
+    position: relative;
+    width: 100%;
+    background-color: transparent;
+    height: 100;
+    z-index: 5;
+}
+
+/* style de notre menu static */
+
+.menu-static{
+    width: 100%;
+    
+}
+
+
+.menu-vertical{
+    background-color: transparent;
+    display: block;
+    width: 150px;
+    height: 200px;
+    margin-right: 0px;
+    text-align: center;
+    left: 89.5%;
+    z-index: 10;
+    position: relative;
+    position: fixed;
+    opacity: 1;
+    color: #333;
+    
+}
+
+nav > ul li ion-icon:hover{
+    color: #ffc045;
+    transform: translateX(10px);
+    transition: 0.7s;
+}
+
+
+
+.menu-vertical li{
+    list-style-type: none;
+    position: relative;
+}
+
+
+
+.menu-vertical li a{
+    text-decoration: none;
+    color: #ffc045;
+    
+}
+
+.menu-vertical li:hover{
+    font-size: 19px;
+    transition: 0.7s;
+    transform: translate(-10px);
+}
+
+/* style faisant apparaitre le sous-menu 
+une fois que le souris passe sur le menu principale  */
+.sous-menu-vertical{
+    list-style-type: none;
+    position: relative;
+    top: 10px;
+    display: none;
+    font-size: 18px;
+    font-weight: 900;
+    border: 2px solid #333;
+    border-radius: 30px;
+    line-height: 35px;
+    color: #333;
+}
+
+
+
+nav > ul li:hover .sous-menu-vertical{
+    display: block;
+    transition: 0.7s;
+    color: #fff;
+}
+
+/*juliana*/
+footer{
+    position: relative;
+   bottom: -30px;
+    width: 100%;
+    height: 400px;
+    background: #111;
+    color: #d9d9d9;
+    margin-left: 0%;
+    
+    
+}
+.tout{
+    display: flex;
+    height: 62%;
+    margin-top: 50px;
+    width: 103%;
+    margin-left: -10px;
+    
+
+}
+.esti{
+    font-size: 200%;
+    position: relative;
+    left: 20px;
+}
+.tete{
+    position: relative;
+    left: 82px;
+    top: 20px;
+    
+}
+.ADDRESS{
+    font-size: 150%;
+
+    
+}
+.ADD{
+    position: relative;
+    right: 31%;
+    width: 24%;
+    top: 20px;
+
+}
+.doc{
+    position: relative;
+    top: 25px;
+
+}
+.COURSES{
+    font-size: 150%;
+}
+.Sub{
+ font-size: 150%;
+ position: relative;
+ top: -30px;
+}
+.entete{
+    position: relative;
+    right: 200px;
+    top: 20px;
+}
+.para{
+    width: 34%;
+    position: relative;
+    top: 18px;
+    color: white;
+    left: 20px;
+}
+.icone a i{
+    position: relative;
+    top: 50px;
+    height: 40px;
+    width: 40px;
+    background: #1a1a1a;
+    line-height: 40px;
+    text-align: center;
+    font-size: 18px;
+    border-radius: 5px;
+    color: #fff;
+    transition:0.4s ;
+    left: 20px;
+}
+.icone a i:hover{
+    background:#ffc045;
+}
+.GPS  i {
+    position:relative;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    line-height: 40px;
+    text-align: center;
+    font-size: 18px;
+    color:#fff;
+    background:#1a1a1a;
+    margin-right: 15px;
+    transition:0.4s ;
+}
+.phone i{
+    position:relative;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    line-height: 40px;
+    text-align: center;
+    font-size: 18px;
+    color:#fff;
+    background:#1a1a1a;
+    margin-right: 15px;
+    transition:0.4s ;
+}
+.envelope i{
+    position:relative;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    line-height: 40px;
+    text-align: center;
+    font-size: 18px;
+    color:#fff;
+    background:#1a1a1a;
+    margin-right: 15px;
+    transition:0.4s ;
+}
+.GPS i:hover{
+    background:#0a91ab;
+}
+.phone i:hover{
+    background:#0a91ab;
+}
+.envelope i:hover{
+    background:#0a91ab;
+}
+.COU{
+    position: relative;
+    right: 320px;
+    top: 20px;
+}
+.membre{
+    position: relative;
+    top: 35px;
+
+}
+.img ion-icon{
+    font-size: 30px;
+    position: relative;
+    right: 30px;
+}
+input{
+    position: relative;
+    top: -60px;
+    left: 120px;
+    height: 32px;
+}
+#envoyer{
+    position: relative;
+    left:147%;
+    top: -99px;
+    width: 85px;
+    height: 40px;
+    background: #ffc045;
+}
+.underline{
+    width: 100px;
+    height: 5px;
+    background: #767676;
+    border-radius:3px ;
+    position: absolute;
+    top: 30px; 
+}
+.underline span{
+    width: 15px;
+    height: 100%;
+    background: #ffc045;
+    position: absolute;
+    border-radius: 3px;
+    top: 0;
+    left: 10px;
+    animation: moving 2s linear infinite;
+}
+@keyframes moving {
+    0%{
+        left: -7px;
+    }
+    100%{
+        left: 90%;
+    }
+}
+.logo{
+    position: relative;
+    top:50px;
+    margin-left:40%;                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+
+}
+#juliana{
+    width: 107%;
+    height: 100%;
+    margin-top: 5%;
+    padding-bottom: 10px;
+    top: 80px;
+    padding-left:10px ;
+}
+input[type= "text"] .search-text placeholder {
+    position: relative;
+    top: 10%;
+}

@@ -1,0 +1,226 @@
+.slider{
+    padding-bottom: 20px;
+}
+.team{
+     text-align: center;
+     border: .5px solid #ddd;
+     background: #1b9597 ;
+     border-radius: 15px 15px;
+     width: 260px;
+}
+.team{
+    box-shadow: 5px 0px 5px 0px wheat;
+}
+.team img{
+    border-radius: 15px 15px;
+    padding-bottom: 10px;
+}
+.team a i{
+    font-size: 20px;
+    padding: 4px 5px;
+}
+.team a i:hover{
+    color: aquamarine;
+}
+.team h3{
+    color: white;
+    padding: 5px 0px;
+}
+.team p{
+    color: #feb139;
+    font-size: 20px;
+    padding-bottom: 20px;
+}
+.team a{
+    text-decoration: none;
+}
+/*
+.left_arrow{
+    position: absolute;
+    top: 40%;
+    left: -3%;
+    font-size: 20px;
+    height: 35px;
+    width: 35px;
+    /*background: palevioletred;
+    color: bisque;
+    border-radius: 50%;
+    z-index: 99;
+    text-align: center;
+    line-height: 1.5;
+}
+.left_arrow:hover{
+    color: pink;
+}
+.right_arrow{
+    position: absolute;
+    top: 40%;
+    right: -3%;
+    font-size: 20px;
+    height: 35px;
+    width: 35px;
+}
+*/
+.contact{
+    text-align: center;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 50px;
+    color: pink;
+    padding-bottom: 10px;
+}
+.conteneur{
+    margin-top: 5%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    width: 100%;
+    height: 100%;
+    padding: 20px 100px;
+}
+.conteneur::after{
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-size: contain;
+    z-index: -1;
+    filter: blur(50px);
+}
+.contact-box{
+    max-width: 850px;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: #fff;
+    box-shadow: 0px 0px 19px 5px rgba(0, 0, 0, 0.19);
+}
+.left{
+    height: 100%;
+    background: url(../imgs/3.jpg);
+    background-size: cover;
+}
+.right{
+    padding: 25px 40px;
+}
+h2{
+    position: relative;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+}
+h2::after{
+    content: '';
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    transform: translateX(-50%);
+    height: 4px;
+    width: 50px;
+    border-radius: 2px;
+    background-color: pink;
+}
+.field{
+    width: 100%;
+    padding: 0.5rem 1rem;
+    outline: none;
+    border: 2px solid rgba(0, 0, 0, 0);
+    background-color: rgba(230, 230, 230, 0.6);
+    font-size: 1.1rem;
+    margin-bottom: 22px;
+    transition: .3s;
+}
+.field:hover{
+    background-color: aqua;
+}
+.field:focus{
+    background-color: #fff;
+    border: 2px solid rgba(30, 85, 250, 0.47);
+}
+.area{
+    min-height: 150px;
+}
+.bouton{
+    width: 100%;
+    padding: 0.5rem 1rem;
+    font-size: 1.1rem;
+    background-color: rgb(204, 148, 28);
+    cursor: pointer;
+    outline: none;
+    color: #fff;
+    border: none;
+    border-radius: 25px 25px 25px 25px;
+}
+.bouton:hover{
+    background-color: #dd2694;
+}
+
+@media screen and(max-width: 880px){
+    .contact-box{
+        grid-template-columns: 1fr;
+    }
+    .left{
+        height: 200px;
+    }
+}
+/*Mode nuit*/
+.toggle {
+    position: absolute;
+    top: 0.1em;
+    right: 0.2rem;
+    /*transform: translate(650%, -610%);       position du boutton sur le repère xy*/
+    transform: scale(0.7);
+    z-index: 100;
+}
+
+input[type="checkbox"] {
+    position: relative;
+    width: 80px;
+    height: 40px;
+    -webkit-appearance: none;
+    background: #c6c6c6;
+    outline: none;
+    border-radius: 20px;
+    box-shadow: inset 0 0 5px rgba(0, 0, 0, .2);
+    transition: .5s;
+}
+
+input:checked[type="checkbox"] {
+    background: #03a9f4;
+}
+
+input[type="checkbox"]:before {
+    content: '';
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    border-radius: 20px;
+    top: 0;
+    left: 0;
+    background: #fff;
+    transform: scale(1.1);
+    transition: .5s;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, .2);
+}
+
+input:checked[type="checkbox"]:before {
+    left: 40px;
+}
+
+.mode {
+    position: absolute;
+    top: 1.5rem;
+    left: 1.6rem;
+    transform: scale(3.5);
+}
+
+.mode_color {
+    color: yellow;
+}
+
+.moonColor {
+    color: blue;
+}
